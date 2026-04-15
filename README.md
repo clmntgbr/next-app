@@ -145,11 +145,3 @@ npx shadcn@latest add button
 ```tsx
 import { Button } from "@/components/ui/button"
 ```
-
-## Notes and Next Steps
-
-- The route segment name `dee593b110504cd6b99541539649944b` can be renamed to a clearer path (for example `/api/user/me`) if you want more readable endpoints.
-- Consider adding tests for:
-  - auth failures (401)
-  - backend error propagation
-  - user provider loading/error states
